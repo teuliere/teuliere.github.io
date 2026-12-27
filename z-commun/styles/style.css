@@ -1,7 +1,8 @@
 html {
-    font-size: 14px; /* px signifie 'pixels': la taille de base pour la police est désormais 10 pixels de haut  */
+    font-size: 14px; /* px signifie 'pixels': la taille de base pour la police est désormais 14 pixels de haut  */
     font-family: 'Open Sans', sans-serif; /* cela devrait être le reste du résultat obtenu à partir de Google fonts */
-    background-color: #ffffbf;
+    /*background-color: #ffffbf;*/
+    background-color: white;
 }
 p,li,th,caption,label {
   font-size: 16px;    
@@ -20,7 +21,7 @@ input {
 }
 
 #voieferre {
-    color: salmon;
+    color: #B84A39;
   }
 .ma-classe {
     color: blue;
@@ -46,9 +47,25 @@ h1 {
 }
 
 h2 {
-    font-family: 'Mountains of Christmas', cursive;
-    color:crimson;
+    /*font-family: 'Mountains of Christmas', cursive;*/
+    font-family: 'Open Sans', sans-serif; 
+    /*color:crimson;*/
+    color:#800000;
     font-size: 30px;
+}
+h3 {
+    /*font-family: 'Mountains of Christmas', cursive;*/
+    font-family: 'Open Sans', sans-serif; 
+    /*color:crimson;*/
+    color:black;
+    font-size: 20px;
+}
+h4 {
+    /*font-family: 'Mountains of Christmas', cursive;*/
+    font-family: 'Open Sans', sans-serif; 
+    /*color:crimson;*/
+    color:black;
+    font-size: 18px;
 }
 
 img {
@@ -59,9 +76,11 @@ img {
 body {
   width: 800px;
   margin: 0 auto;
-  background-color: papayawhip;
+  background-color: white;
+
+  /*background-color: papayawhip;*/
   padding: 0 20px 20px 20px;
-  border: 5px solid black;
+  /*border: 5px solid black;*/
 }
 
 /*
@@ -77,12 +96,13 @@ body {
   max-width: 200px;
   width: auto;
   padding: 10px 30px 10px 20px;
-  font-size: 14px;
+  font-weight: bold;
+  font-size: 16px;
   line-height: 1;
   border: 2px solid blue;
   border-radius: 4px;
   color: blue;
-  background-color: white;
+  background-color: #EAF2FF;
     transition: all 0.1s;}
 
  .Bouton-retour:hover,.Bouton-suivant:hover,.Bouton-precedent:hover {
@@ -150,4 +170,48 @@ body {
     margin-top: 20px;
     margin-bottom: 0;
     font-weight:bolder;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 15px;
+}
+
+.menu-item {
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover img {
+    transform: scale(1.03);
+}
+
+.menu-item h5 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.menu-item:hover h5 {
+    color: #0077cc;
+}
+
+/* Tablette et mobile */
+@media screen and (max-width: 500px) {
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
 }
