@@ -2,7 +2,7 @@ html {
     font-size: 14px; /* px signifie 'pixels': la taille de base pour la police est désormais 14 pixels de haut  */
     font-family: 'Open Sans', sans-serif; /* cela devrait être le reste du résultat obtenu à partir de Google fonts */
     /*background-color: #ffffbf;*/
-    background-color: white;
+    background-color: #F8F6F0;
 }
 p,li,th,caption,label {
   font-size: 16px;    
@@ -77,7 +77,7 @@ img {
 body {
   width: 800px;
   margin: 0 auto;
-  background-color: white;
+  background-color: #F8F6F0;
 
   /*background-color: papayawhip;*/
   padding: 0 20px 20px 20px;
